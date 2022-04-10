@@ -13,7 +13,7 @@ We host our Community using [Matrix](https://www.Matrix.org), which is then [bri
 
 <sup>**Why Matrix?**</sup>
 
-<sup>Beyond the simple fact that a bridged community allows more people to participate, there are issues with platforms like [Discord who reserve the right to terminate your account at their discretion](https://discord.com/terms) (under "Termination"), among other things. I also had my account disabled for around 10 days with no response from Discord. At 30 days they delete your account. 
+<sup>Beyond the simple fact that a bridged community allows more people to participate, there are issues with platforms like [Discord who reserve the right to terminate your account at their discretion](https://discord.com/terms#termination) (under "Termination"), among other things. I also had my account disabled for around 10 days with no response from Discord. At 30 days they delete your account. 
 </sup>
 
 <sup>I wasn't alone either. Here's a [story of someone who had a 100k+ community, Discord disabled their account and only responded with canned (auto-reply) responses.](https://twitter.com/Milk_Mango_Disc/status/1506339763531370499) 7+ years of messages gone as well. It nearly happened to me, but discord messaged me ~10 days afterwards (rare) and I was able to get my account back. 

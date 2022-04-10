@@ -1,9 +1,9 @@
 **Matrix**
-- Visualistic Studios | `#Main:visualistic-studios.ems.host`
-- VisFoundation | `#VisFoundation:visualistic-studios.ems.host`
-- VisAI | `#VisAI:visualistic-studios.ems.host`
-- VisBP | `#VisBP:visualistic-studios.ems.host`
-- VisGM | `#VisGM:visualistic-studios.ems.host`
+- [Visualistic Studios](https://matrix.to/#/#main:visualistic-studios.ems.host) | `#Main:visualistic-studios.ems.host`
+- [VisFoundation](https://matrix.to/#/#VisFoundation:visualistic-studios.ems.host) | `#VisFoundation:visualistic-studios.ems.host`
+- [VisAI](https://matrix.to/#/#visai:visualistic-studios.ems.host) | `#VisAI:visualistic-studios.ems.host`
+- [VisBP](https://matrix.to/#/#visbp:visualistic-studios.ems.host) | `#VisBP:visualistic-studios.ems.host`
+- [VisGM](https://matrix.to/#/#visgm:visualistic-studios.ems.host) | `#VisGM:visualistic-studios.ems.host`
 
 **Twitter**
 - [Visualistic Studios](https://www.twitter.com/VisStudios)

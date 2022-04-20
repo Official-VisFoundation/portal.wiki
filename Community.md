@@ -4,9 +4,9 @@ We host our Community using [Matrix](https://www.Matrix.org), which is then [bri
 
 ### **Join with what works for you:**
 - [Matrix](https://matrix.to/#/#VisFoundation:visualistic-studios.ems.host)
-- [Discord](https://discord.gg/FEnDUZ7rNK)
 - [Telegram](https://t.me/VisFoundation)
 - IRC (Coming Soon)
+- [Discord](https://discord.gg/FEnDUZ7rNK)
 
 ------
 

@@ -5,14 +5,6 @@
 - [VisBP](https://matrix.to/#/#visbp:visualistic-studios.ems.host) | `#VisBP:visualistic-studios.ems.host`
 - [VisGM](https://matrix.to/#/#visgm:visualistic-studios.ems.host) | `#VisGM:visualistic-studios.ems.host`
 
-**Twitter**
-- [Visualistic Studios](https://www.twitter.com/VisStudios)
-- [VisFoundation](https://twitter.com/VisFoundation_)
-- [VisAI](https://twitter.com/VisAI_Official)
-- [VisBP](https://twitter.com/VisBP_Official)
-- [VisGM](https://twitter.com/VisGM_Official)
-
-
 **Telegram**
 
 - [Visualistic Studios](https://t.me/VisualisticStudios)
@@ -21,7 +13,12 @@
 - [VisBP](https://t.me/VisBP_Official)
 - [VisGM](https://t.me/VisGM_Official)
 
-[RSS]() (Not Live Yet!)
+**Twitter**
+- [Visualistic Studios](https://www.twitter.com/VisStudios)
+- [VisFoundation](https://twitter.com/VisFoundation_)
+- [VisAI](https://twitter.com/VisAI_Official)
+- [VisBP](https://twitter.com/VisBP_Official)
+- [VisGM](https://twitter.com/VisGM_Official)
 
 **Facebook**
 - [Visualistic Studios](https://www.facebook.com/VisualisticStudios)
@@ -36,3 +33,8 @@
 - [VisAI](https://www.instagram.com/visai.official)
 - [VisBP](https://www.instagram.com/visbp.official)
 - [VisGM](https://www.instagram.com/visgm.official)
+
+**Discord**
+- [VisFoundation](https://discord.gg/FEnDUZ7rNK)
+
+[RSS]() (Not Live Yet!)

@@ -4,7 +4,9 @@
 This wiki is still in the works! Please forgive any missing links / info for now. Thank you ❤️
 
 ## Get Started
-- [FAQ](https://github.com/Official-VisFoundation/portal/wiki/FAQ)
-- [Community](https://github.com/Official-VisFoundation/portal/wiki/Community)
-- [Support](https://github.com/Official-VisFoundation/portal/wiki/Support)
-- [News](https://github.com/Official-VisFoundation/portal/wiki/News)
+* [FAQ](https://github.com/Official-VisFoundation/portal/wiki/FAQ)
+* [Products](https://github.com/Official-VisFoundation/portal/wiki/Products)
+* [News](https://github.com/Official-VisFoundation/portal/wiki/News)
+* [Community](https://github.com/Official-VisFoundation/portal/wiki/Community)
+* [Get Involved](https://github.com/Official-VisFoundation/portal/wiki/Get-Involved)
+* [Support](https://github.com/Official-VisFoundation/portal/wiki/Support)

@@ -1,10 +1,10 @@
 Pick a platform and send us a message!
 
 **Official Support**
-- [Twitter](https://www.twitter.com/VisStudios)
-- [Facebook](https://www.facebook.com/VisFoundation.Official)
-- [Telegram](https://t.me/VisFoundation_bot)
 - [Email](mailto:support@vis-foundation.com)
+- [Twitter](https://www.twitter.com/VisStudios) (Temporarily Down)
+- [Facebook](https://www.facebook.com/VisFoundation.Official) (Temporarily Down)
+- [Telegram](https://t.me/VisFoundation_bot) (Temporarily Down)
 - Matrix (Coming Soon)
 - IRC (Coming Soon)
 - Discord (Coming Soon)

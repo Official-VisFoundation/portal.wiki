@@ -6,8 +6,7 @@ We host our Community using [Matrix](https://www.Matrix.org), which is then [bri
 - [Matrix](https://matrix.to/#/#VisFoundation:visualistic-studios.ems.host)
 - [Telegram](https://t.me/VisFoundation)
 - IRC (Coming Soon)
-- [Discord](https://discord.gg/FEnDUZ7rNK)
-
+- [![](https://discord.com/api/guilds/619036501031911435/widget.png)](https://discord.gg/FEnDUZ7rNK)
 ------
 
 
